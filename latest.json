@@ -1,5 +1,5 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "release_url": "https://github.com/BaranziniLab/spoketest-explorer/releases/latest",
   "notes": "Switch between SPOKEtest, SPOKEdev and SPOKE; the Assistant now runs on BioRouter."
 }
