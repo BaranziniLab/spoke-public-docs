@@ -1,0 +1,5231 @@
+{
+  "AFFECTS_CamG": {
+    "count": 13741,
+    "properties": {
+      "anova_mut_feature": {
+        "type": "String"
+      },
+      "anova_mut_id": {
+        "type": "String"
+      },
+      "anova_mut_type": {
+        "type": "String"
+      },
+      "ic50_anova": {
+        "type": "Double"
+      },
+      "pvalue_anova": {
+        "type": "Double"
+      },
+      "sensitivity_anova": {
+        "type": "String"
+      },
+      "sources": {
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "ASSOCIATES_DaG": {
+    "count": 218163,
+    "properties": {
+      "diseases_confidences": {
+        "indexed": false,
+        "type": "DoubleArray"
+      },
+      "diseases_identifiers": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "diseases_scores": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "diseases_sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "gwas_pvalue": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "ASSOCIATES_GaS": {
+    "count": 41546,
+    "properties": {
+      "source": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "Anatomy": {
+    "count": 16143,
+    "properties": {
+      "aliases": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "bto": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "mesh_id": {
+        "indexed": false,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "synonyms": {
+        "indexed": true,
+        "type": "StringArray"
+      }
+    },
+    "relationships": {
+      "EXPRESSES_AeG": {
+        "direction": "out",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "ISA_AiA": {
+        "direction": "out",
+        "labels": [
+          "Anatomy"
+        ],
+        "properties": {
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "LOCALIZES_DlA": {
+        "direction": "in",
+        "labels": [
+          "Disease"
+        ],
+        "properties": {
+          "cooccur": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "enrichment": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "fisher": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "odds": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "PARTOF_ApA": {
+        "direction": "out",
+        "labels": [
+          "Anatomy"
+        ],
+        "properties": {
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "PARTOF_CTpA": {
+        "direction": "in",
+        "labels": [
+          "CellType"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "BINDS_CbP": {
+    "count": 839837,
+    "properties": {
+      "bindingdb_ic50s": {
+        "indexed": false,
+        "type": "DoubleArray"
+      },
+      "bindingdb_k": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "bindingdb_kds": {
+        "indexed": false,
+        "type": "DoubleArray"
+      },
+      "bindingdb_kis": {
+        "indexed": false,
+        "type": "DoubleArray"
+      },
+      "bindingdb_sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "bindingdb_urls": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "chembl_action_type": {
+        "type": "String"
+      },
+      "drugcentral_relationship": {
+        "type": "StringArray"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "BINDS_CbPD": {
+    "count": 110142,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "BiologicalProcess": {
+    "count": 13682,
+    "properties": {
+      "description": {
+        "indexed": true,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "license": {
+        "indexed": false,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "url": {
+        "indexed": false,
+        "type": "String"
+      },
+      "vestige": {
+        "indexed": false,
+        "type": "Boolean"
+      }
+    },
+    "relationships": {
+      "PARTICIPATES_GpBP": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "evidence": {
+            "indexed": false,
+            "type": "String"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "unbiased": {
+            "indexed": false,
+            "type": "Boolean"
+          },
+          "vestige": {
+            "indexed": false,
+            "type": "Boolean"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "Blend": {
+    "count": 3983,
+    "properties": {
+      "identifier": {
+        "indexed": false,
+        "type": "Long"
+      },
+      "name": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "relationships": {
+      "CONTAINS_BcC": {
+        "direction": "out",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "category": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "CONTAINS_BcF": {
+        "direction": "out",
+        "labels": [
+          "Food"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "CONTAINS_DScB": {
+        "direction": "in",
+        "labels": [
+          "DietarySupplement"
+        ],
+        "properties": {
+          "operation": {
+            "indexed": false,
+            "type": "String"
+          },
+          "quantity": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "unit": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "CATALYZES_ECcR": {
+    "count": 18800,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "CAUSES_CcSE": {
+    "count": 155640,
+    "properties": {
+      "sources": {
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "CAUSES_OcD": {
+    "count": 739,
+    "properties": {
+      "evidence": {
+        "indexed": false,
+        "type": "String"
+      },
+      "position": {
+        "indexed": false,
+        "type": "String"
+      },
+      "pubmed": {
+        "indexed": false,
+        "type": "Long"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "CLEAVESTO_PctP": {
+    "count": 41882,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "CONSUMES_RcC": {
+    "count": 49684,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "CONTAINS_BcC": {
+    "count": 9499,
+    "properties": {
+      "category": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "CONTAINS_BcF": {
+    "count": 6377,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "CONTAINS_DScB": {
+    "count": 4981,
+    "properties": {
+      "operation": {
+        "indexed": false,
+        "type": "String"
+      },
+      "quantity": {
+        "indexed": false,
+        "type": "Long"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "unit": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "CONTAINS_DScC": {
+    "count": 134053,
+    "properties": {
+      "category": {
+        "indexed": false,
+        "type": "String"
+      },
+      "operator": {
+        "indexed": false,
+        "type": "String"
+      },
+      "quantity": {
+        "indexed": false,
+        "type": "Long"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "unit": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "CONTAINS_FcC": {
+    "count": 25155,
+    "properties": {
+      "content": {
+        "indexed": false,
+        "type": "String"
+      },
+      "food_name": {
+        "indexed": false,
+        "type": "String"
+      },
+      "orig_unit": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "CONTRAINDICATES_CcD": {
+    "count": 11715,
+    "properties": {
+      "act_sources": {
+        "type": "StringArray"
+      },
+      "source": {
+        "type": "StringArray"
+      },
+      "sources": {
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "CellType": {
+    "count": 2754,
+    "properties": {
+      "description": {
+        "indexed": true,
+        "type": "String"
+      },
+      "hybrid_node_name": {
+        "indexed": false,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "synonyms": {
+        "indexed": true,
+        "type": "StringArray"
+      }
+    },
+    "relationships": {
+      "EXPRESSEDIN_GeiCT": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "distribution": {
+            "indexed": false,
+            "type": "String"
+          },
+          "group": {
+            "indexed": false,
+            "type": "String"
+          },
+          "ncpm": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "specific_ncpm": {
+            "indexed": false,
+            "type": "String"
+          },
+          "specificity_score": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "ISA_CTiCT": {
+        "direction": "out",
+        "labels": [
+          "CellType"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "PARTOF_CTpA": {
+        "direction": "out",
+        "labels": [
+          "Anatomy"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "CellularComponent": {
+    "count": 1899,
+    "properties": {
+      "description": {
+        "indexed": true,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "license": {
+        "indexed": false,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "url": {
+        "indexed": false,
+        "type": "String"
+      },
+      "vestige": {
+        "indexed": false,
+        "type": "Boolean"
+      }
+    },
+    "relationships": {
+      "PARTICIPATES_GpCC": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "evidence": {
+            "indexed": false,
+            "type": "String"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "unbiased": {
+            "indexed": false,
+            "type": "Boolean"
+          },
+          "vestige": {
+            "indexed": false,
+            "type": "Boolean"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "Complex": {
+    "count": 2855,
+    "properties": {
+      "assembly": {
+        "indexed": false,
+        "type": "String"
+      },
+      "complex_portal": {
+        "indexed": false,
+        "type": "String"
+      },
+      "description": {
+        "indexed": true,
+        "type": "String"
+      },
+      "evidence_code": {
+        "indexed": false,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "synonyms": {
+        "indexed": true,
+        "type": "StringArray"
+      }
+    },
+    "type": "node"
+  },
+  "Compound": {
+    "count": 3177357,
+    "properties": {
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "max_phase": {
+        "indexed": true,
+        "type": "Long"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "smiles": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "standardized_smiles": {
+        "indexed": true,
+        "type": "String"
+      },
+      "synonyms": {
+        "indexed": true,
+        "type": "StringArray"
+      },
+      "xrefs": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "relationships": {
+      "BINDS_CbP": {
+        "direction": "out",
+        "labels": [
+          "Protein"
+        ],
+        "properties": {
+          "bindingdb_ic50s": {
+            "indexed": false,
+            "type": "DoubleArray"
+          },
+          "bindingdb_k": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "bindingdb_kds": {
+            "indexed": false,
+            "type": "DoubleArray"
+          },
+          "bindingdb_kis": {
+            "indexed": false,
+            "type": "DoubleArray"
+          },
+          "bindingdb_sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "bindingdb_urls": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "chembl_action_type": {
+            "type": "String"
+          },
+          "drugcentral_relationship": {
+            "type": "StringArray"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "BINDS_CbPD": {
+        "direction": "out",
+        "labels": [
+          "ProteinDomain"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "CONSUMES_RcC": {
+        "direction": "in",
+        "labels": [
+          "Reaction"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "CONTAINS_BcC": {
+        "direction": "in",
+        "labels": [
+          "Blend"
+        ],
+        "properties": {
+          "category": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "CONTAINS_DScC": {
+        "direction": "in",
+        "labels": [
+          "DietarySupplement"
+        ],
+        "properties": {
+          "category": {
+            "indexed": false,
+            "type": "String"
+          },
+          "operator": {
+            "indexed": false,
+            "type": "String"
+          },
+          "quantity": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "unit": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "CONTAINS_FcC": {
+        "direction": "in",
+        "labels": [
+          "Food"
+        ],
+        "properties": {
+          "content": {
+            "indexed": false,
+            "type": "String"
+          },
+          "food_name": {
+            "indexed": false,
+            "type": "String"
+          },
+          "orig_unit": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "DOWNREGULATES_CdG": {
+        "direction": "out",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "pvalue": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "zscore": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "HASROLE_ChC": {
+        "direction": "out",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "INCLUDES_PCiC": {
+        "direction": "in",
+        "labels": [
+          "PharmacologicClass"
+        ],
+        "properties": {
+          "license": {
+            "indexed": false,
+            "type": "String"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "unbiased": {
+            "indexed": false,
+            "type": "Boolean"
+          },
+          "vestige": {
+            "indexed": false,
+            "type": "Boolean"
+          }
+        }
+      },
+      "INTERACTS_PiC": {
+        "direction": "in",
+        "labels": [
+          "Protein"
+        ],
+        "properties": {
+          "database": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "experimental": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "overall_confidence": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "prediction": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "textmining": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "IN_CLINICAL_TRIALS_FOR_CictD": {
+        "direction": "out",
+        "labels": [
+          "Disease"
+        ],
+        "properties": {
+          "phase": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "purpose": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "ISA_CiC": {
+        "direction": "out",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "MENTIONED_CLINICAL_TRIALS_FOR_CmctD": {
+        "direction": "out",
+        "labels": [
+          "Disease"
+        ],
+        "properties": {
+          "phase": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "purpose": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "PARTOF_CpC": {
+        "direction": "out",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "PRODUCES_RpC": {
+        "direction": "in",
+        "labels": [
+          "Reaction"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "RESISTANT_TO_mGrC": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "clin_sig": {
+            "indexed": false,
+            "type": "String"
+          },
+          "disease": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "disease_id": {
+            "indexed": false,
+            "type": "LongArray"
+          },
+          "pubmed": {
+            "indexed": false,
+            "type": "LongArray"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "tier": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "url": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "variant": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "RESPONSE_TO_mGrC": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "clin_sig": {
+            "indexed": false,
+            "type": "String"
+          },
+          "disease": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "disease_id": {
+            "indexed": false,
+            "type": "LongArray"
+          },
+          "pubmed": {
+            "indexed": false,
+            "type": "LongArray"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "tier": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "url": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "variant": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "TREATS_CtD": {
+        "direction": "out",
+        "labels": [
+          "Disease"
+        ],
+        "properties": {
+          "act_sources": {
+            "type": "StringArray"
+          },
+          "phase": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "purpose": {
+            "type": "StringArray"
+          },
+          "source": {
+            "type": "StringArray"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "UPREGULATES_CuG": {
+        "direction": "out",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "pvalue": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "zscore": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "DECREASEDIN_PdD": {
+    "count": 1,
+    "properties": {
+      "pmid_list": {
+        "type": "String"
+      },
+      "preprint_list": {
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "DOWNREGULATES_AdG": {
+    "count": 65854,
+    "properties": {
+      "fdr": {
+        "type": "Double"
+      },
+      "log2fc": {
+        "type": "Double"
+      },
+      "pvalue": {
+        "type": "Double"
+      },
+      "sources": {
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "DOWNREGULATES_CdG": {
+    "count": 307019,
+    "properties": {
+      "pvalue": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "zscore": {
+        "indexed": false,
+        "type": "Double"
+      }
+    },
+    "type": "relationship"
+  },
+  "DOWNREGULATES_GPdG": {
+    "count": 15935,
+    "properties": {
+      "pvalue": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "zscore": {
+        "indexed": false,
+        "type": "Double"
+      }
+    },
+    "type": "relationship"
+  },
+  "DOWNREGULATES_KGdG": {
+    "count": 496023,
+    "properties": {
+      "pvalue": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "zscore": {
+        "indexed": false,
+        "type": "Double"
+      }
+    },
+    "type": "relationship"
+  },
+  "DOWNREGULATES_OGdG": {
+    "count": 63760,
+    "properties": {
+      "pvalue": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "zscore": {
+        "indexed": false,
+        "type": "Double"
+      }
+    },
+    "type": "relationship"
+  },
+  "DatabaseTimestamp": {
+    "count": 119,
+    "properties": {
+      "created": {
+        "indexed": false,
+        "type": "LocalDateTime"
+      },
+      "name": {
+        "indexed": false,
+        "type": "String"
+      },
+      "updated": {
+        "indexed": false,
+        "type": "LocalDateTime"
+      }
+    },
+    "type": "node"
+  },
+  "DietarySupplement": {
+    "count": 20235,
+    "properties": {
+      "amino_acid_count": {
+        "indexed": false,
+        "type": "String"
+      },
+      "botanical_count": {
+        "indexed": false,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": false,
+        "type": "Long"
+      },
+      "information_source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "mineral_count": {
+        "indexed": false,
+        "type": "String"
+      },
+      "name": {
+        "indexed": false,
+        "type": "String"
+      },
+      "other_ingredients_count": {
+        "indexed": false,
+        "type": "String"
+      },
+      "product_type": {
+        "indexed": false,
+        "type": "String"
+      },
+      "quantity": {
+        "indexed": false,
+        "type": "Long"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "supplement_type": {
+        "indexed": false,
+        "type": "String"
+      },
+      "unit": {
+        "indexed": false,
+        "type": "String"
+      },
+      "vitamin_count": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "relationships": {
+      "CONTAINS_DScB": {
+        "direction": "out",
+        "labels": [
+          "Blend"
+        ],
+        "properties": {
+          "operation": {
+            "indexed": false,
+            "type": "String"
+          },
+          "quantity": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "unit": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "CONTAINS_DScC": {
+        "direction": "out",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "category": {
+            "indexed": false,
+            "type": "String"
+          },
+          "operator": {
+            "indexed": false,
+            "type": "String"
+          },
+          "quantity": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "unit": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "Disease": {
+    "count": 12479,
+    "properties": {
+      "Linkout": {
+        "indexed": false,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "mesh_list": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "obsolete": {
+        "indexed": false,
+        "type": "Boolean"
+      },
+      "omim_list": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "relationships": {
+      "ASSOCIATES_DaG": {
+        "direction": "out",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "diseases_confidences": {
+            "indexed": false,
+            "type": "DoubleArray"
+          },
+          "diseases_identifiers": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "diseases_scores": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "diseases_sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "gwas_pvalue": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "CAUSES_OcD": {
+        "direction": "in",
+        "labels": [
+          "Organism"
+        ],
+        "properties": {
+          "evidence": {
+            "indexed": false,
+            "type": "String"
+          },
+          "position": {
+            "indexed": false,
+            "type": "String"
+          },
+          "pubmed": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "EXPRESSEDIN_GeiD": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "distribution": {
+            "indexed": false,
+            "type": "String"
+          },
+          "group": {
+            "indexed": false,
+            "type": "String"
+          },
+          "ptpm": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "specificity_score": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "IN_CLINICAL_TRIALS_FOR_CictD": {
+        "direction": "in",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "phase": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "purpose": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "ISA_DiD": {
+        "direction": "out",
+        "labels": [
+          "Disease"
+        ],
+        "properties": {
+          "source": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "LOCALIZES_DlA": {
+        "direction": "out",
+        "labels": [
+          "Anatomy"
+        ],
+        "properties": {
+          "cooccur": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "enrichment": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "fisher": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "odds": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "MARKER_NEG_GmnD": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "p_value": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "MARKER_POS_GmpD": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "p_value": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "MENTIONED_CLINICAL_TRIALS_FOR_CmctD": {
+        "direction": "in",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "phase": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "purpose": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "PRESENTS_DpS": {
+        "direction": "out",
+        "labels": [
+          "Symptom"
+        ],
+        "properties": {
+          "cooccur": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "enrichment": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "fisher": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "odds": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "percentage_total_diagnosed_at_time_point1": {
+            "type": "String"
+          },
+          "percentage_total_diagnosed_at_time_point2": {
+            "type": "String"
+          },
+          "percentage_total_diagnosed_at_time_point3": {
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "symptom_frequency_among_acute_omicron_recover_patients": {
+            "type": "String"
+          },
+          "symptom_frequency_among_overall_recover_patients": {
+            "type": "String"
+          },
+          "symptom_frequency_among_postacute_omicron_recover_patients": {
+            "type": "String"
+          },
+          "symptom_frequency_among_postacute_preomicron_recover_patients": {
+            "type": "String"
+          }
+        }
+      },
+      "PREVALENCE_DpL": {
+        "direction": "out",
+        "labels": [
+          "Location"
+        ],
+        "properties": {
+          "data_value": {
+            "type": "Double"
+          },
+          "data_value_type": {
+            "type": "String"
+          },
+          "data_value_unit": {
+            "type": "String"
+          },
+          "geolocation": {
+            "type": "String"
+          },
+          "location_name": {
+            "type": "String"
+          },
+          "lower": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "metric_name": {
+            "indexed": false,
+            "type": "String"
+          },
+          "short_question_text": {
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "state_abbr": {
+            "type": "String"
+          },
+          "state_desc": {
+            "type": "String"
+          },
+          "total_population": {
+            "type": "String"
+          },
+          "upper": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "value": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "year": {
+            "indexed": false,
+            "type": "Long"
+          }
+        }
+      },
+      "RESEMBLES_DrD": {
+        "direction": "out",
+        "labels": [
+          "Disease"
+        ],
+        "properties": {
+          "cooccur": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "enrichment": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "fisher": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "odds": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "TREATS_CtD": {
+        "direction": "in",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "act_sources": {
+            "type": "StringArray"
+          },
+          "phase": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "purpose": {
+            "type": "StringArray"
+          },
+          "source": {
+            "type": "StringArray"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "EC": {
+    "count": 8749,
+    "properties": {
+      "aliases": {
+        "indexed": false,
+        "type": "String"
+      },
+      "class": {
+        "indexed": false,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "reaction": {
+        "indexed": false,
+        "type": "String"
+      },
+      "serial": {
+        "indexed": false,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "subclass": {
+        "indexed": false,
+        "type": "String"
+      },
+      "subsubclass": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "relationships": {
+      "CATALYZES_ECcR": {
+        "direction": "out",
+        "labels": [
+          "Reaction"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "HAS_PhEC": {
+        "direction": "in",
+        "labels": [
+          "Protein"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "ISA_ECiEC": {
+        "direction": "out",
+        "labels": [
+          "EC"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "ENCODES_GeP": {
+    "count": 157322,
+    "properties": {
+      "license": {
+        "indexed": false,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "vestige": {
+        "indexed": false,
+        "type": "Boolean"
+      }
+    },
+    "type": "relationship"
+  },
+  "ENCODES_OeP": {
+    "count": 38028566,
+    "properties": {
+      "source": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "EXPRESSEDIN_GeiCT": {
+    "count": 7128,
+    "properties": {
+      "distribution": {
+        "indexed": false,
+        "type": "String"
+      },
+      "group": {
+        "indexed": false,
+        "type": "String"
+      },
+      "ncpm": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "specific_ncpm": {
+        "indexed": false,
+        "type": "String"
+      },
+      "specificity_score": {
+        "indexed": false,
+        "type": "Double"
+      }
+    },
+    "type": "relationship"
+  },
+  "EXPRESSEDIN_GeiD": {
+    "count": 5679,
+    "properties": {
+      "distribution": {
+        "indexed": false,
+        "type": "String"
+      },
+      "group": {
+        "indexed": false,
+        "type": "String"
+      },
+      "ptpm": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "specificity_score": {
+        "indexed": false,
+        "type": "Double"
+      }
+    },
+    "type": "relationship"
+  },
+  "EXPRESSEDIN_PeCT": {
+    "count": 808890,
+    "properties": {
+      "cell": {
+        "type": "String"
+      },
+      "condition": {
+        "type": "String"
+      },
+      "gene_id": {
+        "type": "Double"
+      },
+      "level": {
+        "type": "String"
+      },
+      "marker": {
+        "type": "String"
+      },
+      "protein_is_a_cellMArker": {
+        "type": "String"
+      },
+      "reliability": {
+        "type": "String"
+      },
+      "sources": {
+        "type": "StringArray"
+      },
+      "species": {
+        "type": "String"
+      },
+      "tissue": {
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "EXPRESSES_AeG": {
+    "count": 413121,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "ExtracellularParticle": {
+    "count": 1671,
+    "properties": {
+      "experiment_name": {
+        "indexed": false,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": false,
+        "type": "Long"
+      },
+      "sample": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sample_name": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "species": {
+        "indexed": false,
+        "type": "String"
+      },
+      "year": {
+        "indexed": false,
+        "type": "Long"
+      }
+    },
+    "type": "node"
+  },
+  "FOUNDIN_CfL": {
+    "count": 129065,
+    "properties": {
+      "date": {
+        "type": "StringArray"
+      },
+      "date_type": {
+        "type": "StringArray"
+      },
+      "media": {
+        "type": "StringArray"
+      },
+      "metrics": {
+        "type": "StringArray"
+      },
+      "sources": {
+        "type": "StringArray"
+      },
+      "unit": {
+        "type": "StringArray"
+      },
+      "value": {
+        "type": "StringArray"
+      },
+      "year": {
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "Food": {
+    "count": 15093,
+    "properties": {
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "obsolete": {
+        "indexed": false,
+        "type": "Boolean"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "subset_list": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "relationships": {
+      "CONTAINS_BcF": {
+        "direction": "in",
+        "labels": [
+          "Blend"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "CONTAINS_FcC": {
+        "direction": "out",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "content": {
+            "indexed": false,
+            "type": "String"
+          },
+          "food_name": {
+            "indexed": false,
+            "type": "String"
+          },
+          "orig_unit": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "ISA_FiF": {
+        "direction": "out",
+        "labels": [
+          "Food"
+        ],
+        "properties": {
+          "source": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "Gene": {
+    "count": 20833,
+    "properties": {
+      "chembl_id": {
+        "indexed": false,
+        "type": "String"
+      },
+      "chromosome": {
+        "indexed": false,
+        "type": "String"
+      },
+      "description": {
+        "indexed": true,
+        "type": "String"
+      },
+      "ensembl": {
+        "indexed": true,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "Long"
+      },
+      "license": {
+        "indexed": false,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "synonyms": {
+        "indexed": true,
+        "type": "StringArray"
+      },
+      "vestige": {
+        "indexed": false,
+        "type": "Boolean"
+      }
+    },
+    "relationships": {
+      "ASSOCIATES_DaG": {
+        "direction": "in",
+        "labels": [
+          "Disease"
+        ],
+        "properties": {
+          "diseases_confidences": {
+            "indexed": false,
+            "type": "DoubleArray"
+          },
+          "diseases_identifiers": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "diseases_scores": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "diseases_sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "gwas_pvalue": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "ASSOCIATES_GaS": {
+        "direction": "out",
+        "labels": [
+          "Symptom"
+        ],
+        "properties": {
+          "source": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "DOWNREGULATES_CdG": {
+        "direction": "in",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "pvalue": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "zscore": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "DOWNREGULATES_GPdG": {
+        "direction": "out",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "pvalue": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "zscore": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "DOWNREGULATES_KGdG": {
+        "direction": "out",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "pvalue": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "zscore": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "DOWNREGULATES_OGdG": {
+        "direction": "out",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "pvalue": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "zscore": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "ENCODES_GeP": {
+        "direction": "out",
+        "labels": [
+          "Protein"
+        ],
+        "properties": {
+          "license": {
+            "indexed": false,
+            "type": "String"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "vestige": {
+            "indexed": false,
+            "type": "Boolean"
+          }
+        }
+      },
+      "EXPRESSEDIN_GeiCT": {
+        "direction": "out",
+        "labels": [
+          "CellType"
+        ],
+        "properties": {
+          "distribution": {
+            "indexed": false,
+            "type": "String"
+          },
+          "group": {
+            "indexed": false,
+            "type": "String"
+          },
+          "ncpm": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "specific_ncpm": {
+            "indexed": false,
+            "type": "String"
+          },
+          "specificity_score": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "EXPRESSEDIN_GeiD": {
+        "direction": "out",
+        "labels": [
+          "Disease"
+        ],
+        "properties": {
+          "distribution": {
+            "indexed": false,
+            "type": "String"
+          },
+          "group": {
+            "indexed": false,
+            "type": "String"
+          },
+          "ptpm": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "specificity_score": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "EXPRESSES_AeG": {
+        "direction": "in",
+        "labels": [
+          "Anatomy"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "MARKER_NEG_GmnD": {
+        "direction": "out",
+        "labels": [
+          "Disease"
+        ],
+        "properties": {
+          "p_value": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "MARKER_POS_GmpD": {
+        "direction": "out",
+        "labels": [
+          "Disease"
+        ],
+        "properties": {
+          "p_value": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "PARTICIPATES_GpBP": {
+        "direction": "out",
+        "labels": [
+          "BiologicalProcess"
+        ],
+        "properties": {
+          "evidence": {
+            "indexed": false,
+            "type": "String"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "unbiased": {
+            "indexed": false,
+            "type": "Boolean"
+          },
+          "vestige": {
+            "indexed": false,
+            "type": "Boolean"
+          }
+        }
+      },
+      "PARTICIPATES_GpCC": {
+        "direction": "out",
+        "labels": [
+          "CellularComponent"
+        ],
+        "properties": {
+          "evidence": {
+            "indexed": false,
+            "type": "String"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "unbiased": {
+            "indexed": false,
+            "type": "Boolean"
+          },
+          "vestige": {
+            "indexed": false,
+            "type": "Boolean"
+          }
+        }
+      },
+      "PARTICIPATES_GpMF": {
+        "direction": "out",
+        "labels": [
+          "MolecularFunction"
+        ],
+        "properties": {
+          "evidence": {
+            "indexed": false,
+            "type": "String"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "unbiased": {
+            "indexed": false,
+            "type": "Boolean"
+          },
+          "vestige": {
+            "indexed": false,
+            "type": "Boolean"
+          }
+        }
+      },
+      "PARTICIPATES_GpPW": {
+        "direction": "out",
+        "labels": [
+          "Pathway"
+        ],
+        "properties": {
+          "database": {
+            "indexed": false,
+            "type": "String"
+          },
+          "license": {
+            "indexed": false,
+            "type": "String"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "unbiased": {
+            "indexed": false,
+            "type": "Boolean"
+          },
+          "vestige": {
+            "indexed": false,
+            "type": "Boolean"
+          }
+        }
+      },
+      "PARTICIPATES_GpR": {
+        "direction": "out",
+        "labels": [
+          "Reaction"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "version": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "PARTOF_GpPG": {
+        "direction": "out",
+        "labels": [
+          "PwGroup"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "version": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "RESISTANT_TO_mGrC": {
+        "direction": "out",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "clin_sig": {
+            "indexed": false,
+            "type": "String"
+          },
+          "disease": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "disease_id": {
+            "indexed": false,
+            "type": "LongArray"
+          },
+          "pubmed": {
+            "indexed": false,
+            "type": "LongArray"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "tier": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "url": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "variant": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "RESPONSE_TO_mGrC": {
+        "direction": "out",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "clin_sig": {
+            "indexed": false,
+            "type": "String"
+          },
+          "disease": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "disease_id": {
+            "indexed": false,
+            "type": "LongArray"
+          },
+          "pubmed": {
+            "indexed": false,
+            "type": "LongArray"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "tier": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "url": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "variant": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "TARGETS_MtG": {
+        "direction": "in",
+        "labels": [
+          "MiRNA"
+        ],
+        "properties": {
+          "prediction_score": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "UPREGULATES_CuG": {
+        "direction": "in",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "pvalue": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "zscore": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "UPREGULATES_GPuG": {
+        "direction": "out",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "pvalue": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "zscore": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "UPREGULATES_KGuG": {
+        "direction": "out",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "pvalue": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "zscore": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "UPREGULATES_OGuG": {
+        "direction": "out",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "pvalue": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "zscore": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "HASROLE_ChC": {
+    "count": 39270,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "HAS_PhEC": {
+    "count": 3769609,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "INCLUDES_PCiC": {
+    "count": 3300,
+    "properties": {
+      "license": {
+        "indexed": false,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "unbiased": {
+        "indexed": false,
+        "type": "Boolean"
+      },
+      "vestige": {
+        "indexed": false,
+        "type": "Boolean"
+      }
+    },
+    "type": "relationship"
+  },
+  "INCREASEDIN_PiD": {
+    "count": 11850,
+    "properties": {
+      "cell_marker": {
+        "type": "String"
+      },
+      "condition": {
+        "type": "String"
+      },
+      "gene_id": {
+        "type": "String"
+      },
+      "pmid_list": {
+        "type": "String"
+      },
+      "preprint_list": {
+        "type": "String"
+      },
+      "sources": {
+        "type": "StringArray"
+      },
+      "species": {
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "INTERACTS_CiF": {
+    "count": 1003,
+    "properties": {
+      "interaction_id": {
+        "type": "String"
+      },
+      "source": {
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "INTERACTS_PDiPD": {
+    "count": 4758,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "INTERACTS_PiC": {
+    "count": 69200000,
+    "properties": {
+      "database": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "experimental": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "overall_confidence": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "prediction": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "textmining": {
+        "indexed": false,
+        "type": "Double"
+      }
+    },
+    "type": "relationship"
+  },
+  "INTERACTS_PiP": {
+    "count": 2428303,
+    "properties": {
+      "article_id": {
+        "type": "String"
+      },
+      "coexpression_score": {
+        "type": "Double"
+      },
+      "confidence": {
+        "type": "Double"
+      },
+      "cooccurrence_score": {
+        "type": "Double"
+      },
+      "databases_score": {
+        "type": "Double"
+      },
+      "domainInteraction": {
+        "type": "Boolean"
+      },
+      "exp_score": {
+        "type": "Double"
+      },
+      "experiments_score": {
+        "type": "Double"
+      },
+      "fusion_score": {
+        "type": "Double"
+      },
+      "is_directed": {
+        "type": "Boolean"
+      },
+      "methods": {
+        "type": "StringArray"
+      },
+      "miscores": {
+        "type": "String"
+      },
+      "neighborhood_score": {
+        "type": "Double"
+      },
+      "p_int": {
+        "type": "Double"
+      },
+      "p_ni": {
+        "type": "Double"
+      },
+      "p_wrong": {
+        "type": "Double"
+      },
+      "pubmedIDs": {
+        "type": "StringArray"
+      },
+      "roleA": {
+        "type": "StringArray"
+      },
+      "roleB": {
+        "type": "StringArray"
+      },
+      "score": {
+        "type": "Double"
+      },
+      "sources": {
+        "type": "StringArray"
+      },
+      "textmining_score": {
+        "type": "Double"
+      },
+      "types": {
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "IN_CLINICAL_TRIALS_FOR_CictD": {
+    "count": 34740,
+    "properties": {
+      "phase": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "purpose": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "ISA_AiA": {
+    "count": 20558,
+    "properties": {
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "ISA_CTiCT": {
+    "count": 4212,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "ISA_CiC": {
+    "count": 264131,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "ISA_DiD": {
+    "count": 18000,
+    "properties": {
+      "source": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "ISA_ECiEC": {
+    "count": 8727,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "ISA_FiF": {
+    "count": 18703,
+    "properties": {
+      "source": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "ISA_OiO": {
+    "count": 61437,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "ISA_PWiPW": {
+    "count": 3201,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "version": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "ISA_SiS": {
+    "count": 364,
+    "type": "relationship"
+  },
+  "LOCALIZES_DlA": {
+    "count": 20844,
+    "properties": {
+      "cooccur": {
+        "indexed": false,
+        "type": "Long"
+      },
+      "enrichment": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "fisher": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "odds": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "Location": {
+    "count": 108480,
+    "properties": {
+      "Linkout": {
+        "indexed": false,
+        "type": "String"
+      },
+      "abbr": {
+        "indexed": false,
+        "type": "String"
+      },
+      "city_fips": {
+        "indexed": false,
+        "type": "String"
+      },
+      "code": {
+        "indexed": false,
+        "type": "String"
+      },
+      "county_fips": {
+        "indexed": false,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "iso3": {
+        "indexed": false,
+        "type": "String"
+      },
+      "latitude": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "longitude": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "state": {
+        "indexed": false,
+        "type": "String"
+      },
+      "state_fips": {
+        "indexed": false,
+        "type": "String"
+      },
+      "state_name": {
+        "indexed": false,
+        "type": "String"
+      },
+      "type": {
+        "indexed": true,
+        "type": "String"
+      },
+      "zipcode_type": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "relationships": {
+      "PARTOF_LpL": {
+        "direction": "out",
+        "labels": [
+          "Location"
+        ],
+        "properties": {
+          "percent_of_place_area_in_zip": {
+            "indexed": false,
+            "type": "String"
+          },
+          "percent_of_zip_area_in_place": {
+            "indexed": false,
+            "type": "String"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "PREVALENCE_DpL": {
+        "direction": "in",
+        "labels": [
+          "Disease"
+        ],
+        "properties": {
+          "data_value": {
+            "type": "Double"
+          },
+          "data_value_type": {
+            "type": "String"
+          },
+          "data_value_unit": {
+            "type": "String"
+          },
+          "geolocation": {
+            "type": "String"
+          },
+          "location_name": {
+            "type": "String"
+          },
+          "lower": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "metric_name": {
+            "indexed": false,
+            "type": "String"
+          },
+          "short_question_text": {
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "state_abbr": {
+            "type": "String"
+          },
+          "state_desc": {
+            "type": "String"
+          },
+          "total_population": {
+            "type": "String"
+          },
+          "upper": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "value": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "year": {
+            "indexed": false,
+            "type": "Long"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "MARKER_NEG_GmnD": {
+    "count": 10069,
+    "properties": {
+      "p_value": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "MARKER_POS_GmpD": {
+    "count": 8153,
+    "properties": {
+      "p_value": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "MEMBEROF_PDmPF": {
+    "count": 17770,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "MENTIONED_CLINICAL_TRIALS_FOR_CmctD": {
+    "count": 34838,
+    "properties": {
+      "phase": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "purpose": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "MiRNA": {
+    "count": 2656,
+    "properties": {
+      "accession": {
+        "indexed": false,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "relationships": {
+      "TARGETS_MtG": {
+        "direction": "out",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "prediction_score": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "MolecularFunction": {
+    "count": 4022,
+    "properties": {
+      "description": {
+        "indexed": true,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "license": {
+        "indexed": false,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "url": {
+        "indexed": false,
+        "type": "String"
+      },
+      "vestige": {
+        "indexed": false,
+        "type": "Boolean"
+      }
+    },
+    "relationships": {
+      "PARTICIPATES_GpMF": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "evidence": {
+            "indexed": false,
+            "type": "String"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "unbiased": {
+            "indexed": false,
+            "type": "Boolean"
+          },
+          "vestige": {
+            "indexed": false,
+            "type": "Boolean"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "Organism": {
+    "count": 356647,
+    "properties": {
+      "biovar": {
+        "indexed": false,
+        "type": "String"
+      },
+      "collection_date": {
+        "indexed": false,
+        "type": "String"
+      },
+      "disease": {
+        "indexed": false,
+        "type": "String"
+      },
+      "genbank_accessions": {
+        "indexed": false,
+        "type": "String"
+      },
+      "genome_size": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "gram_stain": {
+        "indexed": false,
+        "type": "String"
+      },
+      "has_amr_phenotype": {
+        "indexed": false,
+        "type": "String"
+      },
+      "host_age": {
+        "indexed": false,
+        "type": "String"
+      },
+      "host_gender": {
+        "indexed": false,
+        "type": "String"
+      },
+      "host_health": {
+        "indexed": false,
+        "type": "String"
+      },
+      "host_is_chicken": {
+        "indexed": false,
+        "type": "String"
+      },
+      "host_is_cow": {
+        "indexed": false,
+        "type": "String"
+      },
+      "host_is_human": {
+        "indexed": false,
+        "type": "String"
+      },
+      "host_is_pig": {
+        "indexed": false,
+        "type": "String"
+      },
+      "host_name": {
+        "indexed": false,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "isolation_country": {
+        "indexed": false,
+        "type": "String"
+      },
+      "isolation_source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "level": {
+        "indexed": false,
+        "type": "String"
+      },
+      "motility": {
+        "indexed": false,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "oxygen_requirement": {
+        "indexed": false,
+        "type": "String"
+      },
+      "pathovar": {
+        "indexed": false,
+        "type": "String"
+      },
+      "salinity": {
+        "indexed": false,
+        "type": "String"
+      },
+      "serovar": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "sporulation": {
+        "indexed": false,
+        "type": "String"
+      },
+      "strain": {
+        "indexed": false,
+        "type": "String"
+      },
+      "temperature_range": {
+        "indexed": false,
+        "type": "String"
+      },
+      "usa_isolation_country": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "relationships": {
+      "CAUSES_OcD": {
+        "direction": "out",
+        "labels": [
+          "Disease"
+        ],
+        "properties": {
+          "evidence": {
+            "indexed": false,
+            "type": "String"
+          },
+          "position": {
+            "indexed": false,
+            "type": "String"
+          },
+          "pubmed": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "ENCODES_OeP": {
+        "direction": "out",
+        "labels": [
+          "Protein"
+        ],
+        "properties": {
+          "source": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "ISA_OiO": {
+        "direction": "out",
+        "labels": [
+          "Organism"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "PARTICIPATES_CpR": {
+    "count": 2994,
+    "properties": {
+      "sources": {
+        "type": "StringArray"
+      },
+      "version": {
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTICIPATES_GpBP": {
+    "count": 721223,
+    "properties": {
+      "evidence": {
+        "indexed": false,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "unbiased": {
+        "indexed": false,
+        "type": "Boolean"
+      },
+      "vestige": {
+        "indexed": false,
+        "type": "Boolean"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTICIPATES_GpCC": {
+    "count": 107305,
+    "properties": {
+      "evidence": {
+        "indexed": false,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "unbiased": {
+        "indexed": false,
+        "type": "Boolean"
+      },
+      "vestige": {
+        "indexed": false,
+        "type": "Boolean"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTICIPATES_GpMF": {
+    "count": 139298,
+    "properties": {
+      "evidence": {
+        "indexed": false,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "unbiased": {
+        "indexed": false,
+        "type": "Boolean"
+      },
+      "vestige": {
+        "indexed": false,
+        "type": "Boolean"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTICIPATES_GpPW": {
+    "count": 94691,
+    "properties": {
+      "database": {
+        "indexed": false,
+        "type": "String"
+      },
+      "license": {
+        "indexed": false,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "unbiased": {
+        "indexed": false,
+        "type": "Boolean"
+      },
+      "vestige": {
+        "indexed": false,
+        "type": "Boolean"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTICIPATES_GpR": {
+    "count": 371,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "version": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTICIPATES_PGpR": {
+    "count": 7794,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "version": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTICIPATES_PpR": {
+    "count": 2625,
+    "properties": {
+      "sources": {
+        "type": "StringArray"
+      },
+      "version": {
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTOF_ApA": {
+    "count": 9571,
+    "properties": {
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTOF_CTpA": {
+    "count": 899,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTOF_CpC": {
+    "count": 2574,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTOF_CpPG": {
+    "count": 568,
+    "properties": {
+      "sources": {
+        "type": "StringArray"
+      },
+      "version": {
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTOF_GpPG": {
+    "count": 191,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "version": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTOF_LpL": {
+    "count": 114529,
+    "properties": {
+      "percent_of_place_area_in_zip": {
+        "indexed": false,
+        "type": "String"
+      },
+      "percent_of_zip_area_in_place": {
+        "indexed": false,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTOF_PDpP": {
+    "count": 56416607,
+    "properties": {
+      "end": {
+        "indexed": false,
+        "type": "Long"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "start": {
+        "indexed": false,
+        "type": "Long"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTOF_PGpPG": {
+    "count": 4210,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "version": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTOF_PpCP": {
+    "count": 9635,
+    "properties": {
+      "sources": {
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTOF_PpPG": {
+    "count": 5841,
+    "properties": {
+      "sources": {
+        "type": "StringArray"
+      },
+      "version": {
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "PARTOF_RpPW": {
+    "count": 27163,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "version": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "PRESENTS_DpS": {
+    "count": 12702,
+    "properties": {
+      "cooccur": {
+        "indexed": false,
+        "type": "Long"
+      },
+      "enrichment": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "fisher": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "odds": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "percentage_total_diagnosed_at_time_point1": {
+        "type": "String"
+      },
+      "percentage_total_diagnosed_at_time_point2": {
+        "type": "String"
+      },
+      "percentage_total_diagnosed_at_time_point3": {
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "symptom_frequency_among_acute_omicron_recover_patients": {
+        "type": "String"
+      },
+      "symptom_frequency_among_overall_recover_patients": {
+        "type": "String"
+      },
+      "symptom_frequency_among_postacute_omicron_recover_patients": {
+        "type": "String"
+      },
+      "symptom_frequency_among_postacute_preomicron_recover_patients": {
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "PREVALENCE_DpL": {
+    "count": 268700,
+    "properties": {
+      "data_value": {
+        "type": "Double"
+      },
+      "data_value_type": {
+        "type": "String"
+      },
+      "data_value_unit": {
+        "type": "String"
+      },
+      "geolocation": {
+        "type": "String"
+      },
+      "location_name": {
+        "type": "String"
+      },
+      "lower": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "metric_name": {
+        "indexed": false,
+        "type": "String"
+      },
+      "short_question_text": {
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "state_abbr": {
+        "type": "String"
+      },
+      "state_desc": {
+        "type": "String"
+      },
+      "total_population": {
+        "type": "String"
+      },
+      "upper": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "value": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "year": {
+        "indexed": false,
+        "type": "Long"
+      }
+    },
+    "type": "relationship"
+  },
+  "PRODUCES_RpC": {
+    "count": 55056,
+    "properties": {
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "Pathway": {
+    "count": 6776,
+    "properties": {
+      "database": {
+        "indexed": false,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "level": {
+        "indexed": false,
+        "type": "String"
+      },
+      "license": {
+        "indexed": false,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "reactome_id": {
+        "indexed": false,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "synonyms": {
+        "indexed": true,
+        "type": "StringArray"
+      },
+      "url": {
+        "indexed": false,
+        "type": "String"
+      },
+      "version": {
+        "indexed": false,
+        "type": "String"
+      },
+      "vestige": {
+        "indexed": false,
+        "type": "Boolean"
+      }
+    },
+    "relationships": {
+      "ISA_PWiPW": {
+        "direction": "out",
+        "labels": [
+          "Pathway"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "version": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "PARTICIPATES_GpPW": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "database": {
+            "indexed": false,
+            "type": "String"
+          },
+          "license": {
+            "indexed": false,
+            "type": "String"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "unbiased": {
+            "indexed": false,
+            "type": "Boolean"
+          },
+          "vestige": {
+            "indexed": false,
+            "type": "Boolean"
+          }
+        }
+      },
+      "PARTOF_RpPW": {
+        "direction": "in",
+        "labels": [
+          "Reaction"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "version": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "PharmacologicClass": {
+    "count": 635,
+    "properties": {
+      "class_type": {
+        "indexed": false,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "license": {
+        "indexed": false,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "url": {
+        "indexed": false,
+        "type": "String"
+      },
+      "vestige": {
+        "indexed": false,
+        "type": "Boolean"
+      }
+    },
+    "relationships": {
+      "INCLUDES_PCiC": {
+        "direction": "out",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "license": {
+            "indexed": false,
+            "type": "String"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "unbiased": {
+            "indexed": false,
+            "type": "Boolean"
+          },
+          "vestige": {
+            "indexed": false,
+            "type": "Boolean"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "Protein": {
+    "count": 39442384,
+    "properties": {
+      "EC": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "chembl_id": {
+        "indexed": true,
+        "type": "String"
+      },
+      "description": {
+        "indexed": true,
+        "type": "String"
+      },
+      "end": {
+        "type": "Long"
+      },
+      "gene": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "isoform": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "license": {
+        "indexed": false,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "org_name": {
+        "indexed": false,
+        "type": "String"
+      },
+      "org_ncbi_id": {
+        "indexed": false,
+        "type": "String"
+      },
+      "polyprotein": {
+        "type": "String"
+      },
+      "refseq": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "reviewed": {
+        "indexed": false,
+        "type": "String"
+      },
+      "seqids": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "start": {
+        "type": "Long"
+      },
+      "vestige": {
+        "indexed": false,
+        "type": "Boolean"
+      },
+      "vf_category": {
+        "type": "String"
+      },
+      "vf_function": {
+        "type": "String"
+      },
+      "vf_mechanism": {
+        "type": "String"
+      }
+    },
+    "relationships": {
+      "BINDS_CbP": {
+        "direction": "in",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "bindingdb_ic50s": {
+            "indexed": false,
+            "type": "DoubleArray"
+          },
+          "bindingdb_k": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "bindingdb_kds": {
+            "indexed": false,
+            "type": "DoubleArray"
+          },
+          "bindingdb_kis": {
+            "indexed": false,
+            "type": "DoubleArray"
+          },
+          "bindingdb_sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "bindingdb_urls": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "chembl_action_type": {
+            "type": "String"
+          },
+          "drugcentral_relationship": {
+            "type": "StringArray"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "CLEAVESTO_PctP": {
+        "direction": "out",
+        "labels": [
+          "Protein"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "ENCODES_GeP": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "license": {
+            "indexed": false,
+            "type": "String"
+          },
+          "source": {
+            "indexed": false,
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "vestige": {
+            "indexed": false,
+            "type": "Boolean"
+          }
+        }
+      },
+      "ENCODES_OeP": {
+        "direction": "in",
+        "labels": [
+          "Organism"
+        ],
+        "properties": {
+          "source": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "HAS_PhEC": {
+        "direction": "out",
+        "labels": [
+          "EC"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "INTERACTS_PiC": {
+        "direction": "out",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "database": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "experimental": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "overall_confidence": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "prediction": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "textmining": {
+            "indexed": false,
+            "type": "Double"
+          }
+        }
+      },
+      "PARTOF_PDpP": {
+        "direction": "in",
+        "labels": [
+          "ProteinDomain"
+        ],
+        "properties": {
+          "end": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "start": {
+            "indexed": false,
+            "type": "Long"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "ProteinDomain": {
+    "count": 53410,
+    "properties": {
+      "entryName": {
+        "indexed": true,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "relationships": {
+      "BINDS_CbPD": {
+        "direction": "in",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "INTERACTS_PDiPD": {
+        "direction": "out",
+        "labels": [
+          "ProteinDomain"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "MEMBEROF_PDmPF": {
+        "direction": "out",
+        "labels": [
+          "ProteinFamily"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "PARTOF_PDpP": {
+        "direction": "out",
+        "labels": [
+          "Protein"
+        ],
+        "properties": {
+          "end": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "start": {
+            "indexed": false,
+            "type": "Long"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "ProteinFamily": {
+    "count": 1086,
+    "properties": {
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "relationships": {
+      "MEMBEROF_PDmPF": {
+        "direction": "in",
+        "labels": [
+          "ProteinDomain"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "PwGroup": {
+    "count": 6954,
+    "properties": {
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "reactome_id": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "synonyms": {
+        "indexed": true,
+        "type": "StringArray"
+      },
+      "version": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "relationships": {
+      "PARTICIPATES_PGpR": {
+        "direction": "out",
+        "labels": [
+          "Reaction"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "version": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "PARTOF_GpPG": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "version": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "PARTOF_PGpPG": {
+        "direction": "out",
+        "labels": [
+          "PwGroup"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "version": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "REDUCES_SEN_mGrsC": {
+    "count": 1,
+    "properties": {
+      "clin_sig": {
+        "type": "String"
+      },
+      "disease": {
+        "type": "StringArray"
+      },
+      "disease_id": {
+        "type": "LongArray"
+      },
+      "pubmed": {
+        "type": "LongArray"
+      },
+      "sources": {
+        "type": "StringArray"
+      },
+      "tier": {
+        "type": "StringArray"
+      },
+      "url": {
+        "type": "StringArray"
+      },
+      "variant": {
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "REGULATES_PrG": {
+    "count": 16408,
+    "properties": {
+      "PMID": {
+        "type": "String"
+      },
+      "method": {
+        "type": "String"
+      },
+      "sources": {
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "RESEMBLES_DrD": {
+    "count": 23335,
+    "properties": {
+      "cooccur": {
+        "indexed": false,
+        "type": "Long"
+      },
+      "enrichment": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "fisher": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "odds": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "RESISTANT_TO_mGrC": {
+    "count": 72,
+    "properties": {
+      "clin_sig": {
+        "indexed": false,
+        "type": "String"
+      },
+      "disease": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "disease_id": {
+        "indexed": false,
+        "type": "LongArray"
+      },
+      "pubmed": {
+        "indexed": false,
+        "type": "LongArray"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "tier": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "url": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "variant": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "RESPONSE_TO_mGrC": {
+    "count": 137,
+    "properties": {
+      "clin_sig": {
+        "indexed": false,
+        "type": "String"
+      },
+      "disease": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "disease_id": {
+        "indexed": false,
+        "type": "LongArray"
+      },
+      "pubmed": {
+        "indexed": false,
+        "type": "LongArray"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "tier": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "url": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "variant": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "Reaction": {
+    "count": 42279,
+    "properties": {
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "reactome_id": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "synonyms": {
+        "indexed": true,
+        "type": "StringArray"
+      },
+      "version": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "relationships": {
+      "CATALYZES_ECcR": {
+        "direction": "in",
+        "labels": [
+          "EC"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "CONSUMES_RcC": {
+        "direction": "out",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      },
+      "PARTICIPATES_GpR": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "version": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "PARTICIPATES_PGpR": {
+        "direction": "in",
+        "labels": [
+          "PwGroup"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "version": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "PARTOF_RpPW": {
+        "direction": "out",
+        "labels": [
+          "Pathway"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "version": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "PRODUCES_RpC": {
+        "direction": "out",
+        "labels": [
+          "Compound"
+        ],
+        "properties": {
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "SDoH": {
+    "count": 320,
+    "properties": {
+      "data_source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "description": {
+        "indexed": false,
+        "type": "String"
+      },
+      "identifier": {
+        "indexed": false,
+        "type": "String"
+      },
+      "mesh_ids": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "name": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "relationships": {
+      "ISA_SiS": {
+        "direction": "out",
+        "labels": [
+          "SDoH"
+        ]
+      }
+    },
+    "type": "node"
+  },
+  "SideEffect": {
+    "count": 5964,
+    "properties": {
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "node"
+  },
+  "Symptom": {
+    "count": 1963,
+    "properties": {
+      "identifier": {
+        "indexed": true,
+        "type": "String"
+      },
+      "license": {
+        "indexed": false,
+        "type": "String"
+      },
+      "name": {
+        "indexed": true,
+        "type": "String"
+      },
+      "obsolete": {
+        "indexed": false,
+        "type": "Boolean"
+      },
+      "source": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "url": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "relationships": {
+      "ASSOCIATES_GaS": {
+        "direction": "in",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "source": {
+            "indexed": false,
+            "type": "String"
+          }
+        }
+      },
+      "PRESENTS_DpS": {
+        "direction": "in",
+        "labels": [
+          "Disease"
+        ],
+        "properties": {
+          "cooccur": {
+            "indexed": false,
+            "type": "Long"
+          },
+          "enrichment": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "fisher": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "odds": {
+            "indexed": false,
+            "type": "Double"
+          },
+          "percentage_total_diagnosed_at_time_point1": {
+            "type": "String"
+          },
+          "percentage_total_diagnosed_at_time_point2": {
+            "type": "String"
+          },
+          "percentage_total_diagnosed_at_time_point3": {
+            "type": "String"
+          },
+          "sources": {
+            "indexed": false,
+            "type": "StringArray"
+          },
+          "symptom_frequency_among_acute_omicron_recover_patients": {
+            "type": "String"
+          },
+          "symptom_frequency_among_overall_recover_patients": {
+            "type": "String"
+          },
+          "symptom_frequency_among_postacute_omicron_recover_patients": {
+            "type": "String"
+          },
+          "symptom_frequency_among_postacute_preomicron_recover_patients": {
+            "type": "String"
+          }
+        }
+      }
+    },
+    "type": "node"
+  },
+  "TARGETS_MtG": {
+    "count": 1600502,
+    "properties": {
+      "prediction_score": {
+        "indexed": false,
+        "type": "String"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "TRANSPORTS_PtC": {
+    "count": 6443,
+    "properties": {
+      "sources": {
+        "type": "StringArray"
+      },
+      "tc_family": {
+        "type": "String"
+      },
+      "tc_id": {
+        "type": "String"
+      }
+    },
+    "type": "relationship"
+  },
+  "TREATS_CtD": {
+    "count": 57098,
+    "properties": {
+      "act_sources": {
+        "type": "StringArray"
+      },
+      "phase": {
+        "indexed": false,
+        "type": "Long"
+      },
+      "purpose": {
+        "type": "StringArray"
+      },
+      "source": {
+        "type": "StringArray"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "UPREGULATES_AuG": {
+    "count": 8082,
+    "properties": {
+      "fdr": {
+        "type": "Double"
+      },
+      "log2fc": {
+        "type": "Double"
+      },
+      "pvalue": {
+        "type": "Double"
+      },
+      "sources": {
+        "type": "StringArray"
+      }
+    },
+    "type": "relationship"
+  },
+  "UPREGULATES_CuG": {
+    "count": 283944,
+    "properties": {
+      "pvalue": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "zscore": {
+        "indexed": false,
+        "type": "Double"
+      }
+    },
+    "type": "relationship"
+  },
+  "UPREGULATES_GPuG": {
+    "count": 23648,
+    "properties": {
+      "pvalue": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "zscore": {
+        "indexed": false,
+        "type": "Double"
+      }
+    },
+    "type": "relationship"
+  },
+  "UPREGULATES_KGuG": {
+    "count": 515270,
+    "properties": {
+      "pvalue": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "zscore": {
+        "indexed": false,
+        "type": "Double"
+      }
+    },
+    "type": "relationship"
+  },
+  "UPREGULATES_OGuG": {
+    "count": 109557,
+    "properties": {
+      "pvalue": {
+        "indexed": false,
+        "type": "Double"
+      },
+      "sources": {
+        "indexed": false,
+        "type": "StringArray"
+      },
+      "zscore": {
+        "indexed": false,
+        "type": "Double"
+      }
+    },
+    "type": "relationship"
+  },
+  "Version": {
+    "count": 123,
+    "properties": {
+      "description": {
+        "indexed": false,
+        "type": "String"
+      },
+      "timestamp": {
+        "indexed": false,
+        "type": "LocalDateTime"
+      },
+      "version": {
+        "indexed": false,
+        "type": "String"
+      }
+    },
+    "type": "node"
+  }
+}
