@@ -1,0 +1,26 @@
+{
+  "graph": "spokedev",
+  "database": "spoke",
+  "scanned_at": "2026-12-22T23:24:35+00:00",
+  "scan_seconds": 5723.8,
+  "method": "apoc.meta.schema() + db.schema.nodeTypeProperties()/relTypeProperties()",
+  "neo4j": [
+    {
+      "name": "Neo4j Kernel",
+      "versions": [
+        "2026.06.0"
+      ],
+      "edition": "community"
+    },
+    {
+      "name": "Cypher",
+      "versions": [
+        "5",
+        "25"
+      ],
+      "edition": ""
+    }
+  ],
+  "node_types": 38,
+  "relationship_types": 131
+}
